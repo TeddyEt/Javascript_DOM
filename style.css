@@ -1,0 +1,69 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f6f8fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+header, footer {
+  background: #3245a8;
+  color: #fff;
+  text-align: center;
+  padding: 1.2em 0;
+}
+main {
+  max-width: 700px;
+  margin: 2em auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(50,69,168,0.04);
+  padding: 2em;
+}
+section {
+  margin-bottom: 2em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid #e4e7f0;
+}
+section:last-child {
+  border-bottom: none;
+}
+label {
+  font-weight: bold;
+}
+input, button {
+  font-size: 1em;
+  margin: 0.5em 0.5em 0.5em 0;
+  padding: 0.4em 0.8em;
+  border-radius: 4px;
+  border: 1px solid #bfc8e9;
+}
+button {
+  background: #3245a8;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #1a237e;
+}
+#greeting, #sumResult, #titleResult, #countdown, #clickMessage {
+  margin-top: 0.6em;
+  font-style: italic;
+  color: #3245a8;
+}
+ul {
+  margin-top: 0.5em;
+  padding-left: 1.2em;
+}
+body.dark-theme {
+  background: #1a202c;
+  color: #f6f8fa;
+}
+body.dark-theme main, body.dark-theme section {
+  background: #232946;
+  color: #f6f8fa;
+}
+body.dark-theme header, body.dark-theme footer {
+  background: #232946;
+}
